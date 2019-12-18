@@ -89,14 +89,11 @@ module.exports = {
     }
 2. 本地打包编译。
     npm run build
-    
-3. 推送代码到远程仓库
-    git push origin xxx
-    
-4. 服务器用pm2起node服务
+        
+3. 服务器用pm2起node服务
     npm run pm2_start
     
-5. 服务器ip+端口访问，如有需要自行配置ngnix做域名解析
+4. 服务器ip+端口访问，如有需要自行配置ngnix做域名解析
 
 ```
 
