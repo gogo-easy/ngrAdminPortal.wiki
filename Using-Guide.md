@@ -4,7 +4,7 @@ NgrAdminPortal是ngr网关的管理portal，通过一个Portal页管理所有网
 
 ## 页面概览
 
-![页面概览](https://github.com/gogo-easy/ngrAdminPortal/blob/dev-1.0.3/images/Overview.png)
+![页面概览](https://github.com/gogo-easy/ngrAdminPortal/blob/master/images/Overview.png)
 
 上图为NgrAdminPortal的主页面
 
@@ -18,7 +18,7 @@ NgrAdminPortal是ngr网关的管理portal，通过一个Portal页管理所有网
 
 网关管理页面提供网关集群的增删改查，新增网关时可以配置网关集群中ngr实例的QPS。异常响应域还可以定义上游无响应时的返回内容。
 
-![网关列表](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/dev-1.0.3/images/Add_gateway.png)
+![网关列表](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/master/images/Add_gateway.png)
 
 - 网关编码及网关名称：自定义的名称，用于标识网关集群。为了便于运维，一般取具有业务特性的名称。
 
@@ -31,7 +31,7 @@ NgrAdminPortal是ngr网关的管理portal，通过一个Portal页管理所有网
 
 主机管理页面提供网关集群的增删改查，新增主机时可以配置主机的域名及QPS。异常响应域还可以定义上游无响应时的返回内容。
 
-![主机列表](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/dev-1.0.3/images/Add_host.png)
+![主机列表](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/master/images/Add_host.png)
 
 - 所属服务网关：指定主机所属的网关
 
@@ -51,7 +51,7 @@ NgrAdminPortal是ngr网关的管理portal，通过一个Portal页管理所有网
 
 #### 添加路由规则
 
-![添加路由规则](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/dev-1.0.3/images/Add_router_rule.png)
+![添加路由规则](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/master/images/Add_router_rule.png)
 
 - 路由规则名称：路由规则的标识性描述
 - 路由规则上下文：URL中的PATH部分，等效于nginx中的location
@@ -76,11 +76,11 @@ NgrAdminPortal是ngr网关的管理portal，通过一个Portal页管理所有网
 
 添加完路由后，可以设置路由规则的限流规则及上游target
 
-![添加限流规则及上游](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/dev-1.0.3/images/Target.png)
+![添加限流规则及上游](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/master/images/Target.png)
 
 ### AB分流
 
-![AB分流配置]( https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/dev-1.0.3/images/Add_AB.png)
+![AB分流配置]( https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/master/images/Add_AB.png)
 
 - AB分流名称：分流规则的标识性描述
 
@@ -96,4 +96,4 @@ NgrAdminPortal是ngr网关的管理portal，通过一个Portal页管理所有网
 
 插件管理模块用于控制插件的启停及插件的配置。
 
-![插件列表](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/dev-1.0.3/images/Plugins.png)
+![插件列表](https://raw.githubusercontent.com/gogo-easy/ngrAdminPortal/master/images/Plugins.png)
